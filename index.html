@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Level Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside id="left" class="panel">
+        <h2>Level Editor</h2>
+        <select id="levels"></select>
+        <div class="row">
+            <button id="new">New</button>
+            <label class="button">Open <input type="file" id="open" accept=".json,application/json" hidden></label>
+            <button id="save">Save</button>
+        </div>
+        <button id="drive">Drive it</button>
+        <h3>Add</h3>
+        <div id="add"></div>
+        <h3>Under the cursor</h3>
+        <pre id="readout"></pre>
+        <h3>Keys</h3>
+        <pre>Drag        move it, or pan
+Wheel       zoom
+Shift+wheel turn it
+Q / E       turn it 15°
+Delete      remove it
+Ctrl+D      copy it
+Ctrl+Z      undo (Ctrl+Y redo)
+Esc         let go: level settings</pre>
+    </aside>
+    <main>
+        <canvas id="view"></canvas>
+    </main>
+    <aside id="right" class="panel">
+        <h2 id="title">Level</h2>
+        <div id="settings"></div>
+    </aside>
+    <script type="module" src="src/main.js" onerror="document.querySelector('main').innerHTML = '<p class=&quot;failed&quot;>The editor could not load. It needs car-playground served next to it: serve the folder holding both repos (python3 -m http.server in ~/personal, then open /level-editor/), or in VS Code Live Server mount ../car-playground at /car-playground (see README).</p>'"></script>
+</body>
+</html>

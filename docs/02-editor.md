@@ -48,4 +48,4 @@ The playground added a `wreck` prop (a junk car 1.1 m tall, that the monster tru
 
 The playground added the Big rig, a 6×6 truck with no trailer, so it's in the vehicle starts list. The `void` and `finish` surfaces can be painted like any other: `void` as the ground or an area makes a sky level, and the track is the areas and pieces left on it.
 
-The playground's steps 33 and 34 added nine more monster trucks, all in the starts list: the Mini, School bus, Muscle car, Dune racer, Shark, Centipede, Tractor, Tricycle and Locomotive; step 35 the Rocket. The centipede and the locomotive are about 11 m long, so give their starts room.
+The playground's steps 33 and 34 added nine more monster trucks, all in the starts list: the Mini, School bus, Muscle car, Dune racer, Shark, Centipede, Tractor and Locomotive (and a Tricycle, taken out in step 37); step 35 the Rocket; step 37 the Roller, the Track car and the Quad track. The centipede and the locomotive are about 11 m long and the track car 8.4 m, so give their starts room.

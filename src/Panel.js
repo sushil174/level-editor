@@ -2,7 +2,7 @@ import { PIECES, withDefaults } from '../level/pieces.js';
 import { SURFACES } from '../../car-playground/src/world/surfaces.js';
 import { PROP_TYPES } from '../../car-playground/src/world/props.js';
 
-export const VEHICLES = ['Car', 'Tank', 'Truck', 'Pickup', 'Monster', 'Mini', 'School bus', 'Muscle car', 'Dune racer', 'Shark', 'Centipede', 'Tractor', 'Tricycle', 'Locomotive', 'Rocket', 'Big rig', 'Tow truck', 'Bulldozer', '6x6', 'Motorbike', 'Tuk-tuk'];
+export const VEHICLES = ['Car', 'Tank', 'Truck', 'Pickup', 'Monster', 'Mini', 'School bus', 'Muscle car', 'Dune racer', 'Shark', 'Centipede', 'Tractor', 'Locomotive', 'Rocket', 'Roller', 'Track car', 'Quad track', 'Big rig', 'Tow truck', 'Bulldozer', '6x6', 'Motorbike', 'Tuk-tuk'];
 const SURFACE_NAMES = Object.keys(SURFACES);
 
 // Builds the right panel for what's selected. change(final) is called on
